@@ -1,8 +1,4 @@
-<p align="center">
-</p>
 
-<p align="center">
-  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/stargazers"><img src="https://img.shields.io/github/stars/azmedia2006/gemini-sku-rewriter?style=flat-square&color=f7df1e&labelColor=0d1117" alt="Stars" /></a>
   <a href="https://github.com/azmedia2006/gemini-sku-rewriter/network/members"><img src="https://img.shields.io/github/forks/azmedia2006/gemini-sku-rewriter?style=flat-square&color=58a6ff&labelColor=0d1117" alt="Forks" /></a>
   <a href="https://github.com/azmedia2006/gemini-sku-rewriter/issues"><img src="https://img.shields.io/github/issues/azmedia2006/gemini-sku-rewriter?style=flat-square&color=3fb950&labelColor=0d1117" alt="Issues" /></a>
   <a href="https://github.com/azmedia2006/gemini-sku-rewriter"><img src="https://img.shields.io/badge/License-MIT-3fb950?style=flat-square&labelColor=0d1117" alt="License" /></a>
