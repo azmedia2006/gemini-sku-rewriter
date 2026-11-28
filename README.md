@@ -1,23 +1,13 @@
 <p align="center">
-  <img src="./logo-js.svg" alt="gemini-sku-rewriter" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:f7df1e&height=210&section=header&text=gemini-sku-rewriter&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=JS%20Proxy%20Script%20for%20Sniffing%20%26%20Rewriting%20Google%20One%20%2F%20Gemini%20SKUs&descAlignY=62&descSize=16&descColor=c9d1d9" alt="gemini-sku-rewriter" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/stargazers">
-    <img src="https://img.shields.io/github/stars/azmedia2006/gemini-sku-rewriter?style=flat-square&color=f7df1e&labelColor=0d1117" alt="GitHub stars" />
-  </a>
-  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/network/members">
-    <img src="https://img.shields.io/github/forks/azmedia2006/gemini-sku-rewriter?style=flat-square&color=58a6ff&labelColor=0d1117" alt="GitHub forks" />
-  </a>
-  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/issues">
-    <img src="https://img.shields.io/github/issues/azmedia2006/gemini-sku-rewriter?style=flat-square&color=3fb950&labelColor=0d1117" alt="GitHub issues" />
-  </a>
-  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/azmedia2006/gemini-sku-rewriter?style=flat-square&color=8b949e&labelColor=0d1117" alt="License" />
-  </a>
-  <a href="https://shopkey.azmedia247.com/">
-    <img src="https://img.shields.io/badge/ShopKey-azmedia247.com-f7df1e?style=flat-square&labelColor=0d1117" alt="ShopKey AZMedia247" />
-  </a>
+  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/stargazers"><img src="https://img.shields.io/github/stars/azmedia2006/gemini-sku-rewriter?style=flat-square&color=f7df1e&labelColor=0d1117" alt="Stars" /></a>
+  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/network/members"><img src="https://img.shields.io/github/forks/azmedia2006/gemini-sku-rewriter?style=flat-square&color=58a6ff&labelColor=0d1117" alt="Forks" /></a>
+  <a href="https://github.com/azmedia2006/gemini-sku-rewriter/issues"><img src="https://img.shields.io/github/issues/azmedia2006/gemini-sku-rewriter?style=flat-square&color=3fb950&labelColor=0d1117" alt="Issues" /></a>
+  <a href="https://github.com/azmedia2006/gemini-sku-rewriter"><img src="https://img.shields.io/badge/License-MIT-3fb950?style=flat-square&labelColor=0d1117" alt="License" /></a>
+  <a href="https://shopkey.azmedia247.com/"><img src="https://img.shields.io/badge/ShopKey-azmedia247.com-f7df1e?style=flat-square&labelColor=0d1117" alt="ShopKey" /></a>
 </p>
 
 <p align="center">
