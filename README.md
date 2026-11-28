@@ -1,5 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=180&section=header&text=gemini-sku-rewriter&fontSize=44&fontColor=f7df1e&fontAlignY=42&desc=JavaScript%20Proxy%20Script%20%E2%80%A2%20Sniff%20%26%20Rewrite%20Google%20One%20%2F%20Gemini%20SKUs&descAlignY=68&descSize=15&descColor=c9d1d9" alt="gemini-sku-rewriter" width="100%" />
 </p>
 
 <p align="center">
